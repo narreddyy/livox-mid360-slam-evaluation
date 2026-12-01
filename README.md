@@ -135,6 +135,22 @@ bash scripts/run_glim.sh      <bag> configs/glim/config_drone
 Jetson Orin NX (JetPack 6.2, CUDA 12.6), Ubuntu 22.04, ROS 2 Humble,
 Livox Mid-360 + Pixhawk, GLIM runs in GPU mode.
 
-## Author
+## Further documentation
 
-Harsha Reddy
+- [`docs/lidar_sensing_and_materials.md`](docs/lidar_sensing_and_materials.md): Mid-360 vs. spinning LiDARs, material reflectivity experiment, incidence angle and mounting
+- [`docs/dataset_survey.md`](docs/dataset_survey.md): public LiDAR datasets reviewed and why TIERS LiDAR Variability was chosen
+- [`docs/fastlio2.md`](docs/fastlio2.md): FAST-LIO2 working principle, configuration and results
+- [`docs/setup.md`](docs/setup.md), [`docs/workflow.md`](docs/workflow.md), [`docs/concepts.md`](docs/concepts.md), [`docs/failure_analysis.md`](docs/failure_analysis.md)
+
+## Authors and contributions
+
+- **T Harshavardhan Reddy**: DLIO and GLIM methodology and implementation,
+  dataset preparation and conversion, live-drone platform deployment and
+  integration on the Jetson Orin NX (including the GLIM GPU build),
+  evaluation pipeline design (trajectory alignment and APE/RPE scoring),
+  experiments on the TIERS benchmark and the live-drone dataset, results
+  analysis, and failure-case analysis.
+- **Narreddy Nishwanth Reddy**: FAST-LIO2 methodology and implementation,
+  material and incidence-angle effects on LiDAR measurements, dataset survey
+  and LiDAR variability analysis, and the corresponding experiments and
+  results.

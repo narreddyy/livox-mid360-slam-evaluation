@@ -119,6 +119,7 @@ for results, dataset details, and reproduction steps.
 
 Ubuntu 22.04, ROS 2 Humble, x86\_64 (Intel iGPU).
 
-## Author
+## Authors
 
-Harsha Reddy
+T Harshavardhan Reddy, Narreddy Nishwanth Reddy. See
+[`README.md`](README.md#authors-and-contributions) for who did what.
