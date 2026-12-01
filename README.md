@@ -140,6 +140,8 @@ Livox Mid-360 + Pixhawk, GLIM runs in GPU mode.
 - [`docs/lidar_sensing_and_materials.md`](docs/lidar_sensing_and_materials.md): Mid-360 vs. spinning LiDARs, material reflectivity experiment, incidence angle and mounting
 - [`docs/dataset_survey.md`](docs/dataset_survey.md): public LiDAR datasets reviewed and why TIERS LiDAR Variability was chosen
 - [`docs/fastlio2.md`](docs/fastlio2.md): FAST-LIO2 working principle, configuration and results
+- [`docs/kiss_icp.md`](docs/kiss_icp.md): KISS-ICP working principle, configuration, results and failure analysis
+- [`docs/background_and_related_work.md`](docs/background_and_related_work.md): LiDAR working principle, prior benchmark studies, algorithm selection
 - [`docs/setup.md`](docs/setup.md), [`docs/workflow.md`](docs/workflow.md), [`docs/concepts.md`](docs/concepts.md), [`docs/failure_analysis.md`](docs/failure_analysis.md)
 
 ## Authors and contributions
@@ -154,3 +156,9 @@ Livox Mid-360 + Pixhawk, GLIM runs in GPU mode.
   material and incidence-angle effects on LiDAR measurements, dataset survey
   and LiDAR variability analysis, and the corresponding experiments and
   results.
+
+**Other work**: [`docs/kiss_icp.md`](docs/kiss_icp.md) and
+[`docs/background_and_related_work.md`](docs/background_and_related_work.md)
+(LiDAR working principle, KISS-ICP methodology and experiments, literature
+review). Attribution for these sections follows the accompanying project
+report.
