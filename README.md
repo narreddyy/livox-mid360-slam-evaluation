@@ -1,5 +1,7 @@
 # Live Drone Dataset (Livox Mid-360 + Pixhawk)
 
+📄 **Paper**: [*Benchmarking LiDAR-Inertial Odometry and SLAM Methods for GPS-Denied UAV Navigation*](paper.pdf)
+
 In addition to the offline TIERS benchmark (see [`TIERS_DATASET.md`](TIERS_DATASET.md)), this
 repo evaluates the same four methods on **live recordings from an actual UAV
 platform**: a Livox Mid-360 mounted alongside a Pixhawk flight controller,
@@ -161,4 +163,4 @@ Livox Mid-360 + Pixhawk, GLIM runs in GPU mode.
 [`docs/background_and_related_work.md`](docs/background_and_related_work.md)
 (LiDAR working principle, KISS-ICP methodology and experiments, literature
 review). Attribution for these sections follows the accompanying project
-report.
+report ([`paper.pdf`](paper.pdf)).
